@@ -8,13 +8,13 @@
 ### Tracefile Format
 
 The tracefile accepts the following commands:
-* `a Tt Oo Ss Nn Cc`  --> allocates object o to thread t with a size of s bytes, n pointers and class c
-* `+ Tt Oo`  --> adds object o to the rootset of thread t
-* `- Tt Oo`  --> removes object o from the rootset of thread t
-* `- Tt Cc`  --> removes class c from the rootset of thread t
-* `w Tt Pp #n Oo`  --> write reference to object o into slot number n of parent object p in thread t
-* `c Tt Cc Oo`  --> change the class of object o in thread t to class c
-* `r Tt Oo`  --> read from object o
+* `a Tt Oo Ss Nn Cc` allocates object o to thread t with a size of s bytes, n pointers and class c
+* `+ Tt Oo` adds object o to the rootset of thread t
+* `- Tt Oo` removes object o from the rootset of thread t
+* `- Tt Cc` removes class c from the rootset of thread t
+* `w Tt Pp #n Oo` write reference to object o into slot number n of parent object p in thread t
+* `c Tt Cc Oo` change the class of object o in thread t to class c
+* `r Tt Oo` read from object o
 
 ### Troubleshooting
 
