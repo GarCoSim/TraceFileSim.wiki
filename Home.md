@@ -1,3 +1,7 @@
+### Introduction
+
+Start by reading these [slides](https://db.tt/SsK9kfMq)
+
 ### Getting Started
 
 1. Check out the code
